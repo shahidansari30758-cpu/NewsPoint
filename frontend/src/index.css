@@ -1,0 +1,48 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Bitter:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-editorial-red: #DC2626;
+  --color-navy-ink: #111827;
+  --color-paper-white: #FFFFFF;
+  --color-slate-tint: #F8FAFC;
+  --color-slate-border: #E2E8F0;
+  --color-slate-muted: #64748B;
+
+  --font-display: "Bitter", serif;
+  --font-sans: "Mulish", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    background-color: #F8FAFC;
+    color: #111827;
+    font-family: "Mulish", sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Bitter", serif;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+}
